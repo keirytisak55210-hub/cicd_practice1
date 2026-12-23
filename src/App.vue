@@ -38,7 +38,7 @@ const places = [
   },
   {
     name: 'หมู่บ้านสะปัน',
-    category: 'ธรรมชาติ & วิว',
+    category: 'ธรรมชาติ & วิว', 
     area: 'บ่อเกลือ',
     note: 'ลำธารใส คาเฟ่ริมน้ำ และบรรยากาศเงียบสงบ',
     photo: `${baseUrl}places/sapan.jpg`,
